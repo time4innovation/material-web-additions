@@ -15,7 +15,7 @@
 - **Basis für die Statistik:** `Basis: 834b5223723df47d5d2afd0ab7d04acf9fc2dd91` | *Grund: Stand beim Start, kein Ticket-Code im Part*
 
 ## Etappen
-- [ ] E1b: benannter Slot `pagination-leading` in der Paginierung vor „Einträge pro Seite“ (für das Feld „Gehe zu Seite“ in `t4i-global-utilities-mui-components`, D18); Version 1.9.0; lokaler Build zur Prüfung; Push und Merge nach `main` durch den Entwickler
+- [x] E1b: benannter Slot `pagination-leading` in der Paginierung vor „Einträge pro Seite“ (für das Feld „Gehe zu Seite“ in `t4i-global-utilities-mui-components`, D18); Version 1.9.0; lokaler Build zur Prüfung; Push und Merge nach `main` durch den Entwickler
 
 ## Geänderte Dateien
 - `.gitignore` (E1b): vexp-Block (`.vexp/*`, `!.vexp/vexp.toml`), Befund der Start-Prüfung.
@@ -26,3 +26,4 @@
 
 ## Statuszeilen
 - 2026-12-18 09.35: Task angelegt, Branch angelegt.
+- 2026-12-18 09.51: Slot gebaut (`pnpm run build` Exit 0); vom Entwickler committet und nach `main` gemergt (`a570881`); in `t4i-global-utilities-mui-components` und `ecosoil-cms` bezogen. Offen: Sicht-Test E1b, `CHANGELOG.md` beim Ticket-Abschluss.
