@@ -346,6 +346,9 @@ export class DataTable extends LitElement {
             return html`
           <md-data-table-footer>
               <div class="mdc-data-table__pagination-trailing">
+                  <!-- light-DOM content placed before "rows per page", e.g. a "go to page" field -->
+                  <slot name="pagination-leading"></slot>
+
                   <div class="mdc-data-table__pagination-rows-per-page">
                       <div class="mdc-data-table__pagination-rows-per-page-label">
                           ${this.pageSizesLabel}
