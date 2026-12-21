@@ -1,12 +1,12 @@
 # Task #TSK-material-web-additions-002: Slot `pagination-leading` vor „Einträge pro Seite“ in `md-data-table`
-- **Status:** OPEN
+- **Status:** DONE (2026-12-21)
 - **Parent-Ticket-ID:** TKT-t4i-global-utilities-mui-components-006
 - **Parent-Ticket-Titel:** Tabellen-Ausbau und Hinweistexte in Dialogen
-- **Parent-Ticket-Datei:** `.ai_context/tickets/open/TKT-t4i-global-utilities-mui-components-006/TKT-t4i-global-utilities-mui-components-006.md` (Workspace `t4i-workspace`)
+- **Parent-Ticket-Datei:** `.ai_context/tickets/done/TKT-t4i-global-utilities-mui-components-006/TKT-t4i-global-utilities-mui-components-006.md` (Workspace `t4i-workspace`)
 - **Parent-Ticket-Ursprungsprojekt:** `t4i-global-utilities-mui-components` (Ember-Origin-Addon)
 - **Betroffener Part (Hier liegt der Task):** `material-web-additions` (externes Paket, Fork `time4innovation/material-web-additions`, npm-Name `@maicol07/material-web-additions`)
 - **Weitere Tasks desselben Tickets:** `TSK-t4i-global-utilities-mui-components-016` -> `t4i-global-utilities-mui-components` (Ember-Origin-Addon); weitere folgen in E1b (`t4i-global-flex-connector-core`, `ecosoil-cms`)
-- **Übergabe (Zustand, Entscheidungen):** `.ai_context/tickets/open/TKT-t4i-global-utilities-mui-components-006/TKT-t4i-global-utilities-mui-components-006_UEBERGABE.md` (Workspace `t4i-workspace`)
+- **Übergabe (Zustand, Entscheidungen):** `.ai_context/tickets/done/TKT-t4i-global-utilities-mui-components-006/TKT-t4i-global-utilities-mui-components-006_UEBERGABE.md` (Workspace `t4i-workspace`)
 
 ## Kontext
 - **Betroffene Pfade und Abhängigkeiten:** `data-table/internal/data-table.ts` (`renderPagination`). Bezogen per `github:time4innovation/material-web-additions` (Branch `main`) von `t4i-global-utilities-mui-components` und `ecosoil-cms`; neuer Stand erst nach Push und Merge nach `main` beziehbar (`allowBuilds`-Hash).

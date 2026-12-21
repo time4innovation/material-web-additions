@@ -19,6 +19,13 @@
 - [`688d7ce`](https://github.com/maicol07/material-web-additions/commit/688d7ce186a47dfe2796cc443fbfc61008594346) **deps:** ⬆️ Upgraded dependencies
 
 
+## [1.9.0](https://github.com/time4innovation/material-web-additions/compare/39661bc58b4320b3a03e3a0ffcc0b3f83911c86c...a5708815d3ac35b29118cc4fba9de3b6e7b9d6dc) (2026-12-18, Fork time4innovation)
+
+
+### ✨ Features
+
+* **data-table:** ✨ Neuer Slot `pagination-leading` vor „Einträge pro Seite“ in der Paginierung, z. B. für ein Feld „Gehe zu Seite“ ([a570881](https://github.com/time4innovation/material-web-additions/commit/a5708815d3ac35b29118cc4fba9de3b6e7b9d6dc))
+
 ## [1.8.2](https://github.com/time4innovation/material-web-additions/compare/f60be23fe87f2855d15c07ae11b25b3d646e0254...39661bc58b4320b3a03e3a0ffcc0b3f83911c86c) (2026-11-18, Fork time4innovation)
 
 
