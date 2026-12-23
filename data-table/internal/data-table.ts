@@ -516,13 +516,36 @@ export class DataTable extends LitElement {
 
         this.paginate();
 
+        // this element never creates the MDC foundation (it extends LitElement), so the progress indicator is switched here
         if (this.inProgress) {
-            this.mdcFoundation?.showProgress();
+            this.showProgressIndicator();
         } else {
-            this.mdcFoundation?.hideProgress();
+            this.hideProgressIndicator();
         }
 
         this.mdcFoundation?.layout();
+    }
+
+    /**
+     * Shows the progress indicator over the rows below the header, as `MDCDataTableFoundation.showProgress` does.
+     */
+    protected showProgressIndicator() {
+        const tableHeaderHeight = this.headerRowElement?.getBoundingClientRect().height ?? 0;
+        const tableContainerHeight = this.tableContainerElement?.getBoundingClientRect().height ?? 0;
+
+        if (this.progressIndicator) {
+            this.progressIndicator.style.top = `${tableHeaderHeight}px`;
+            this.progressIndicator.style.height = `${Math.max(tableContainerHeight - tableHeaderHeight, 0)}px`;
+        }
+
+        this.tableElement?.classList.add(cssClasses.IN_PROGRESS);
+    }
+
+    /**
+     * Hides the progress indicator, as `MDCDataTableFoundation.hideProgress` does.
+     */
+    protected hideProgressIndicator() {
+        this.tableElement?.classList.remove(cssClasses.IN_PROGRESS);
     }
 
     protected createAdapter(): MDCDataTableAdapter {

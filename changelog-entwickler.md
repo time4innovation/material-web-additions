@@ -1,5 +1,16 @@
 # Changelog für Entwickler
 
+## [1.9.1] - 2026-12-23 06.27 Uhr (TKT-ecosoil-cms-016)
+
+### Technische Hinweise
+
+- Version 1.9.1.
+- Ladebalken -> `md-data-table` legt die MDC-Foundation nie an (erbt von `LitElement`), `updated()` rief deshalb `mdcFoundation?.showProgress()` ins Leere: `in-progress` blendete den Balken nie ein. Neu `showProgressIndicator()` und `hideProgressIndicator()`: setzen `top` und `height` von `.mdc-data-table__progress-indicator` (unter dem Kopf, über den Zeilen) und schalten `mdc-data-table--in-progress` an `.mdc-data-table` direkt.
+
+### Rollout
+
+1. Nach Merge nach `main` in jedem Bezieher (`t4i-global-utilities-mui-components`, `ecosoil-cms`) den vollen Commit-Hash unter `allowBuilds` (`pnpm-workspace.yaml`) setzen und `pnpm update @maicol07/material-web-additions` ausführen.
+
 ## [1.9.0] - 2026-12-18 10.57 Uhr (TKT-t4i-global-utilities-mui-components-006)
 
 ### Technische Hinweise
