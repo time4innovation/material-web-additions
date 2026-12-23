@@ -1,5 +1,16 @@
 # Changelog für Entwickler
 
+## [1.9.2] - 2026-12-23 06.44 Uhr (TKT-ecosoil-cms-016)
+
+### Technische Hinweise
+
+- Version 1.9.2.
+- Ladebalken -> `.mdc-data-table__progress-indicator` steht jetzt in `.mdc-data-table__table` (mit `position: relative`) statt in `.mdc-data-table`; er ist so breit wie alle Spalten und scrollt mit, wenn die Tabelle breiter als ihr Container ist. Die Höhe rechnet `showProgressIndicator()` aus der Tabelle (`tableInnerElement`) ohne Kopf.
+
+### Rollout
+
+1. Nach Merge nach `main` in jedem Bezieher (`t4i-global-utilities-mui-components`, `ecosoil-cms`) den vollen Commit-Hash unter `allowBuilds` (`pnpm-workspace.yaml`) setzen und `pnpm update @maicol07/material-web-additions` ausführen.
+
 ## [1.9.1] - 2026-12-23 06.27 Uhr (TKT-ecosoil-cms-016)
 
 ### Technische Hinweise

@@ -39,6 +39,8 @@ $_custom-property-prefix: "data-table";
 
         .mdc-data-table__table {
             display: table;
+            // the progress indicator stands in the table and covers all columns
+            position: relative;
 
             width: var(--mdc-data-table-width);
             height: var(--mdc-data-table-height);

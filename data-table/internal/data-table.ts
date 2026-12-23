@@ -132,6 +132,8 @@ export class DataTable extends LitElement {
     /** @internal */
     @query('.mdc-data-table__table-container') protected tableContainerElement!: HTMLTableElement;
     /** @internal */
+    @query('.mdc-data-table__table') protected tableInnerElement!: HTMLDivElement;
+    /** @internal */
     @query('.mdc-data-table__header-row') protected headerRowElement!: HTMLTableSectionElement;
     /** @internal */
     @query('.mdc-data-table__progress-indicator') protected progressIndicator!: LinearProgress;
@@ -188,23 +190,24 @@ export class DataTable extends LitElement {
                                 @slotchange=${() => this.requestUpdate()}
                             ></slot>
                         </div>
+
+                        <!-- in the table, so the indicator is as wide as all columns and scrolls with them -->
+                        <div class="mdc-data-table__progress-indicator">
+                            <div class="mdc-data-table__scrim"></div>
+                            <md-progress
+                                indeterminate
+                                class="mdc-data-table__linear-progress"
+                                role="progressbar"
+                                aria-label="Data is being loaded..."
+                                type="linear"
+                            ></md-progress>
+                        </div>
                     </div>
                 </div>
 
                 ${this.renderPagination()}
 
                 <slot name="footer"></slot>
-
-                <div class="mdc-data-table__progress-indicator">
-                    <div class="mdc-data-table__scrim"></div>
-                    <md-progress
-                        indeterminate
-                        class="mdc-data-table__linear-progress"
-                        role="progressbar"
-                        aria-label="Data is being loaded..."
-                        type="linear"
-                    ></md-progress>
-                </div>
             </div>
         `;
     }
@@ -528,14 +531,15 @@ export class DataTable extends LitElement {
 
     /**
      * Shows the progress indicator over the rows below the header, as `MDCDataTableFoundation.showProgress` does.
+     * The indicator stands in the table (not in the container), so its height is the height of the table without the header.
      */
     protected showProgressIndicator() {
         const tableHeaderHeight = this.headerRowElement?.getBoundingClientRect().height ?? 0;
-        const tableContainerHeight = this.tableContainerElement?.getBoundingClientRect().height ?? 0;
+        const tableHeight = this.tableInnerElement?.getBoundingClientRect().height ?? 0;
 
         if (this.progressIndicator) {
             this.progressIndicator.style.top = `${tableHeaderHeight}px`;
-            this.progressIndicator.style.height = `${Math.max(tableContainerHeight - tableHeaderHeight, 0)}px`;
+            this.progressIndicator.style.height = `${Math.max(tableHeight - tableHeaderHeight, 0)}px`;
         }
 
         this.tableElement?.classList.add(cssClasses.IN_PROGRESS);

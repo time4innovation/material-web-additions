@@ -15,7 +15,8 @@
 - **Basis für die Statistik:** `Basis: 5276374c82aed8674acd297402fd79392435ce1f` | *Grund: Stand beim Start, kein Ticket-Code im Part*
 
 ## Etappen
-- [ ] E1d (D27): Ladebalken in `updated()` direkt schalten (Lage unter dem Kopf, Klasse `mdc-data-table--in-progress`), Version 1.9.1, Changelog
+- [x] E1d (D27): Ladebalken in `updated()` direkt schalten (Lage unter dem Kopf, Klasse `mdc-data-table--in-progress`), Version 1.9.1, Changelog (gemergt `24f9021`, Balken im Sicht-Test sichtbar)
+- [ ] E1d (D29): Balken in die Tabelle verschieben, damit er alle Spalten abdeckt, Version 1.9.2
 
 ## Geänderte Dateien (Rückverfolgung)
 - `.ai_context/tasks/TSK-material-web-additions-003.md` (E1d): dieser Task
@@ -24,6 +25,7 @@
 - `changelog-entwickler.md` (E1d): Eintrag 1.9.1 mit Rollout
 - `.ai_context/learnings.md` (E1d): Eintrag 2026-12-23
 - `commit-message.txt` (E1d)
+- `data-table/internal/data-table.ts`, `data-table/internal/_data-table.scss` (E1d, D29): Balken in `.mdc-data-table__table`, `tableInnerElement`, `position: relative`; `package.json` 1.9.1 → 1.9.2; Changelog, Erkenntnis ergänzt
 
 ## Phase 4: Stand
-- E1d gebaut 2026-12-23: `pnpm run build` Exit 0, gebauter Code enthält die Methoden; `git diff` nur die beabsichtigten Zeilen. Sicht-Test erst nach Push und Merge nach `main` und `pnpm update` in den Beziehern möglich.
+- E1d gebaut 2026-12-23: `pnpm run build` Exit 0, gebauter Code enthält die Methoden; `git diff` nur die beabsichtigten Zeilen. Sicht-Test erst nach Push und Merge nach `main` und `pnpm update` in den Beziehern möglich. 1.9.1 gemergt und im Sicht-Test sichtbar; Breite reichte nicht über alle Spalten (D29), 1.9.2 gebaut (`pnpm run build` Exit 0), wartet auf Push und Merge.
