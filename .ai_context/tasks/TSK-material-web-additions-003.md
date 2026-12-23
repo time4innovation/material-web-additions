@@ -1,5 +1,5 @@
 # Task #TSK-material-web-additions-003: Ladebalken der Datentabelle ohne MDC-Foundation einblenden
-- **Status:** IN ARBEIT
+- **Status:** DONE (2026-12-23, 1.9.1 und 1.9.2 nach `main` gemergt)
 - **Parent-Ticket-ID:** TKT-ecosoil-cms-016
 - **Parent-Ticket-Titel:** Anpassungsrunde ecosoil-cms
 - **Parent-Ticket-Datei:** `.ai_context/tickets/open/TKT-ecosoil-cms-016/TKT-ecosoil-cms-016.md` (Workspace `t4i-workspace`)
@@ -16,7 +16,7 @@
 
 ## Etappen
 - [x] E1d (D27): Ladebalken in `updated()` direkt schalten (Lage unter dem Kopf, Klasse `mdc-data-table--in-progress`), Version 1.9.1, Changelog (gemergt `24f9021`, Balken im Sicht-Test sichtbar)
-- [ ] E1d (D29): Balken in die Tabelle verschieben, damit er alle Spalten abdeckt, Version 1.9.2
+- [x] E1d (D29): Balken in die Tabelle verschieben, damit er alle Spalten abdeckt, Version 1.9.2
 
 ## Geänderte Dateien (Rückverfolgung)
 - `.ai_context/tasks/TSK-material-web-additions-003.md` (E1d): dieser Task
@@ -29,3 +29,4 @@
 
 ## Phase 4: Stand
 - E1d gebaut 2026-12-23: `pnpm run build` Exit 0, gebauter Code enthält die Methoden; `git diff` nur die beabsichtigten Zeilen. Sicht-Test erst nach Push und Merge nach `main` und `pnpm update` in den Beziehern möglich. 1.9.1 gemergt und im Sicht-Test sichtbar; Breite reichte nicht über alle Spalten (D29), 1.9.2 gebaut (`pnpm run build` Exit 0), wartet auf Push und Merge.
+- E1 abgenommen 2026-12-23 (Sicht-Tests E1a bis E1d bestanden).
